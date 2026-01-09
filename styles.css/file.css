@@ -1,6 +1,7 @@
 *{
     margin: 0;
     padding: 0;
+    font-family:'Inter', sans-serif;
 }
 nav{
     width: 1600px ;
@@ -25,12 +26,15 @@ nav{
     cursor: pointer;
     width: 164px;
     height: 44px;
-    margin-left: 120px;
+    margin-left: 346px;
     margin-top: 24px;
+    border: none;
     border-radius: 4px;
     background-color: #469165;
     color: #ffffff;
     font-weight: 600;
+    box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.15);
+    background: var(--#30B868, rgba(70, 145, 101, 1));
 }
 .logo img{
     width: 139px;
@@ -47,7 +51,194 @@ nav{
 .banner-container button{
 margin-top: 115px;
 }
-.banner-container {
-width: 770px;
-height: 168px;
+.banner-container .st {
+/* width: 770px; 
+height: 168px;  */
+font-size: 72px;
+font-weight: bold;
+line-height: 84px;
+color: #FFFFFF;
+margin-top: 16px;
+}
+.banner-container .sst{
+font-size: 72px;
+font-weight: bold;
+line-height: 84px;
+color: #30B868;
+}
+.banner-container p{
+    font-size: 18px;
+    color: #FFFFFF;
+    line-height: 24px;
+    font-weight: 400;
+    margin-top: 16px;
+}
+#banner .early{
+    width: 229px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #30B868;
+    padding: 8px 12px 8px 12px;
+    border-radius: 1000px;
+    cursor: pointer;
+}
+#banner .btn{
+    cursor: pointer;
+    width: 251px;
+    height: 52px;
+    border: none;
+    border-radius: 4px;
+    background-color: #469165;
+    color: #ffffff;
+    font-weight: 600;
+
+}
+#banner .btn-2{
+    margin-top: 0;
+    margin-left: 16px;
+    cursor: pointer;
+    width: 198px;
+    height: 52px;
+    border: 1px solid #FFFFFF;
+    border-radius: 4px;
+    box-sizing: border-box;
+    border-radius: 4px;
+    font-weight: 600;
+    color: #FFFFFF;
+    background: none;
+}
+#header{
+    width: 1600px;
+    height: 448px;
+}
+#header .header-card{
+    text-align: center; */
+    width: 1360px;
+    height: 152px;
+    padding-top: 30px;
+    gap: 16px;
+}
+#header .header-card h2{
+    font-size: 48px;
+    color: #001931;
+    font-weight: bold;
+}
+#header .header-card p{
+    margin-top: 16px;
+    font-size: 16px;
+    font-weight: 400;
+}
+#header .book {
+    width: 1360px;
+    max-height: 300px;
+    display: flex;
+    text-align: center;
+    margin-left: 120px;
+    margin-right: 120px;
+}
+.book .bookmark{
+    gap:24px;
+    width: 322px;
+    max-height: 300px;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.06);
+
+}
+#header .bookmark img{
+background-color: #F95555;
+border-radius: 50%;
+}
+#header .bookmark h4{
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 16px;
+}
+#header .bookmark p{
+    margin-top: 16px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    
+}
+#fourth{
+    width: 1600px;
+}
+#fourth .bg-container{
+    display: flex;
+    gap: 40px;
+    padding: 120px;
+}
+.written img {
+width: 16px;
+height: 16px;
+margin-left: 6px;
+margin-right:8px;
+}
+.bg-container .written{
+    margin-top: 102px;
+}
+.written .sol{
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+color: #30B868;
+}
+.written h2{
+    margin-top: 16px;
+    font-size: 48px;
+    font-weight: bold;
+    color: #001931;
+
+}
+.written .para{
+    width: 700px;
+    height: 60px;
+    margin-top: 16px;
+    font-size: 16px;
+    line-height: 20px;
+    color: #627382;
+}
+.written .line{
+    margin-top: 40px;
+    font-size: 16px;
+    font-weight: 500;
+}#fifth{
+    width: 1600px;
+    max-width: 506px;
+
+}#fifth .get {
+    margin-left: 120px;
+    margin-bottom: 120px;
+    width: 1360px;
+    height: 384px;
+    background-color: #F7F6F2;
+}
+#fifth .get-section{
+    text-align: center;
+    padding-top: 80px;
+}
+.get-section h1 {
+font-size: 40px;
+font-weight: bold;
+
+}
+.get-section p {
+    margin-top: 16px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #627382;
+}
+.get-section .btn-3{
+      cursor: pointer;
+    width: 164px;
+    height: 44px;
+    margin-top: 24px;
+    border: none;
+    border-radius: 4px;
+    background-color: #469165;
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.15);
+    background: var(--#30B868, rgba(70, 145, 101, 1));
 }
