@@ -23,6 +23,7 @@ nav{
     padding-left: 20px;
 }
 .logo button{
+    font-size: 16px;
     cursor: pointer;
     width: 164px;
     height: 44px;
@@ -36,6 +37,7 @@ nav{
     box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.15);
     background: var(--#30B868, rgba(70, 145, 101, 1));
 }
+
 .logo img{
     width: 139px;
     height: 60px;
@@ -74,7 +76,9 @@ color: #30B868;
     margin-top: 16px;
 }
 #banner .early{
+    border: none;
     width: 229px;
+    height: 35px;
     font-size: 16px;
     font-weight: 500;
     color: #30B868;
@@ -82,7 +86,10 @@ color: #30B868;
     border-radius: 1000px;
     cursor: pointer;
 }
+
 #banner .btn{
+    margin-block: 30px;
+    font-size: 16px;
     cursor: pointer;
     width: 251px;
     height: 52px;
@@ -91,7 +98,16 @@ color: #30B868;
     background-color: #469165;
     color: #ffffff;
     font-weight: 600;
-
+}
+.btn i{
+    width: 20px;
+    height: 20px;
+    margin-left: 8px;
+}
+.btn-2 i{
+    width: 20px;
+    height: 20px;
+    margin-right: 15px;
 }
 #banner .btn-2{
     margin-top: 0;
@@ -112,10 +128,10 @@ color: #30B868;
     height: 448px;
 }
 #header .header-card{
-    text-align: center; */
+    text-align: center;
     width: 1360px;
     height: 152px;
-    padding-top: 30px;
+    padding-top: 40px;
     gap: 16px;
 }
 #header .header-card h2{
@@ -130,19 +146,21 @@ color: #30B868;
 }
 #header .book {
     width: 1360px;
-    max-height: 300px;
+    height: 300px;
     display: flex;
+    column-gap: 24px;
     text-align: center;
     margin-left: 120px;
     margin-right: 120px;
 }
 .book .bookmark{
-    gap:24px;
+    padding-top: 70px;
+    gap: 16px;
     width: 322px;
     max-height: 300px;
-    padding: 24px;
+    /* padding: 24px; */
     border-radius: 8px;
-    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.06);
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.075);
 
 }
 #header .bookmark img{
@@ -230,9 +248,10 @@ font-weight: bold;
     color: #627382;
 }
 .get-section .btn-3{
-      cursor: pointer;
-    width: 164px;
-    height: 44px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 194px;
+    height: 52px;
     margin-top: 24px;
     border: none;
     border-radius: 4px;
@@ -241,4 +260,48 @@ font-weight: bold;
     font-weight: 600;
     box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.15);
     background: var(--#30B868, rgba(70, 145, 101, 1));
+}
+.btn-3 i {
+    width: 20px;
+    height: 20px;
+    margin-left: 1px;
+}
+#last{
+    margin-top: 120px;
+    width: 1600px;
+    height: 349px;
+    background-color: #001931;
+}
+.foot .logo-s {
+    display: flex;
+    padding-top: 120px;
+    margin-left: 120px;
+}.logo-s .social{
+    margin-left: 790px;
+}.social p{
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 28px;
+}
+.social img {
+cursor: pointer;
+margin-top: 16px;
+margin-right: 16px;
+width: 20px;
+height: 20px;
+}
+#last .pp{
+    border-top: 1px solid #54555867;
+    max-width: 1360px;
+    max-height: 24px;
+    padding-top: 30px;
+    margin-block: 80px;
+    margin-left: 120px;
+    margin-right: 120px;
+    color: #fafafa;
+    line-height: 24px;
+    font-size: 16px;
+    font-weight: 400;
+    text-align: center;
 }
